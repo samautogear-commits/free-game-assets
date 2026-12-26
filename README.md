@@ -13,10 +13,11 @@ Each whole pack costs $1.
 
 Also on itch.io as one [free game kit](https://lanternrocket.itch.io/free-game-kit).
 
-Bundles for $1 each: [all five model packs](https://itch.io/s/249871/3d-model-bundle-home-town-space-dungeon-and-nature) and [icons, effects, skies and surfaces](https://itch.io/s/249874/game-art-bundle-icons-effects-skies-and-surfaces) until January 5, 2027, [both sound packs](https://itch.io/s/249771/game-sound-bundle-sci-fi-and-fantasy) until January 25, 2027.
+Bundles for $1 each: [all five model packs](https://itch.io/s/249871/3d-model-bundle-home-town-space-dungeon-and-nature) and [menus, icons, effects, skies and surfaces]() until January 5, 2027, [both sound packs](https://itch.io/s/249771/game-sound-bundle-sci-fi-and-fantasy) until January 25, 2027.
 
 | | Free here | The whole pack |
 |---|---|---|
+| ![Game menus](pictures/game-menus.jpg) | **[Game menus](game-menus)**: 14 pieces, buttons, panels and symbols in four styles (PNG, 9-slice) | [494 game menu pieces](https://lanternrocket.itch.io/game-menu-pack) |
 | ![Game icons](pictures/game-icons.jpg) | **[Game icons](game-icons)**: ten icons in two styles, potion, sword, chest, bear, armchair, car, house, rocket, mushroom, tree (PNG) | [384 game icons](https://lanternrocket.itch.io/384-game-icons) |
 | ![Home models](pictures/home-models.jpg) | **[Home models](home-models)**: armchair, coffee table, bookshelf, plant, teddy bear (GLB and OBJ) | [108 low poly home models](https://lanternrocket.itch.io/108-home-models) |
 | ![Town models](pictures/town-models.jpg) | **[Town models](town-models)**: yellow house, red car, straight road, tree, bench (GLB and OBJ) | [76 low poly town models](https://lanternrocket.itch.io/76-town-models) |
