@@ -11,6 +11,8 @@ Everything in this folder is free to use in your games, apps and films, also in 
 
 Each whole pack costs $1.
 
+Also on itch.io as one [free game kit](https://lanternrocket.itch.io/free-game-kit).
+
 Bundles for $1 each: [all five model packs](https://itch.io/s/249871/3d-model-bundle-home-town-space-dungeon-and-nature) and [icons, effects, skies and surfaces](https://itch.io/s/249874/game-art-bundle-icons-effects-skies-and-surfaces) until January 5, 2027, [both sound packs](https://itch.io/s/249771/game-sound-bundle-sci-fi-and-fantasy) until January 25, 2027.
 
 | | Free here | The whole pack |
