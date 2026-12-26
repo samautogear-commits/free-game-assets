@@ -13,6 +13,7 @@ Each whole pack costs $1.
 
 | | Free here | The whole pack |
 |---|---|---|
+| ![Space models](pictures/space-models.jpg) | **[Space models](space-models)**: station wall, floor, crate, small robot, blue fighter (GLB and OBJ) | [80 low poly space models](https://lanternrocket.itch.io/80-space-models) |
 | ![Dungeon models](pictures/dungeon-models.jpg) | **[Dungeon models](dungeon-models)**: wall, floor, chest, sword, red potion (GLB and OBJ) | [85 low poly dungeon models](https://lanternrocket.itch.io/85-dungeon-models) |
 | ![Nature models](pictures/nature-models.jpg) | **[Nature models](nature-models)**: pine, oak, mossy rock, campfire, mushroom (GLB and OBJ) | [88 low poly nature models](https://lanternrocket.itch.io/88-nature-models) |
 | ![Game effects](pictures/effects.jpg) | **[Effects](effects)**: explosion and fire, 64 pictures each, see-through PNG | [33 game effects](https://lanternrocket.itch.io/33-game-effects) |
