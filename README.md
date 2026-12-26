@@ -11,7 +11,7 @@ Everything in this folder is free to use in your games, apps and films, also in 
 
 Each whole pack costs $1.
 
-Bundles for $1 each: [all three model packs](https://itch.io/s/249871/3d-model-bundle-space-dungeon-and-nature) and [effects, skies and surfaces](https://itch.io/s/249874/game-art-bundle-effects-skies-and-surfaces) until January 5, 2027, [both sound packs](https://itch.io/s/249771/game-sound-bundle-sci-fi-and-fantasy) until January 25, 2027.
+Bundles for $1 each: [all four model packs](https://itch.io/s/249871/3d-model-bundle-town-space-dungeon-and-nature) and [effects, skies and surfaces](https://itch.io/s/249874/game-art-bundle-effects-skies-and-surfaces) until January 5, 2027, [both sound packs](https://itch.io/s/249771/game-sound-bundle-sci-fi-and-fantasy) until January 25, 2027.
 
 | | Free here | The whole pack |
 |---|---|---|
