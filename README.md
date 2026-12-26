@@ -17,6 +17,7 @@ Bundles for $1 each: [all six model packs](https://itch.io/s/249871/3d-model-bun
 
 | | Free here | The whole pack |
 |---|---|---|
+| ![Animated animals](pictures/animated-animals.jpg) | **[Animated animals](animated-animals)**: fox, cow, duck, small dog, with their movements (GLB, OBJ and icons) | [64 animated low poly animals](https://lanternrocket.itch.io/64-animated-animals) |
 | ![Food models](pictures/food-models.jpg) | **[Food models](food-models)**: burger, apple, donut, pizza slice, crate of carrots (GLB, OBJ and icons) | [145 low poly food models and 143 icons](https://lanternrocket.itch.io/145-food-models) |
 | ![Game menus](pictures/game-menus.jpg) | **[Game menus](game-menus)**: 14 pieces, buttons, panels and symbols in four styles (PNG, 9-slice) | [494 game menu pieces](https://lanternrocket.itch.io/game-menu-pack) |
 | ![Game icons](pictures/game-icons.jpg) | **[Game icons](game-icons)**: ten icons in two styles, potion, sword, chest, bear, armchair, car, house, rocket, mushroom, tree (PNG) | [384 game icons](https://lanternrocket.itch.io/384-game-icons) |
