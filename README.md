@@ -15,6 +15,7 @@ Bundles for $1 each: [all three model packs](https://itch.io/s/249871/3d-model-b
 
 | | Free here | The whole pack |
 |---|---|---|
+| ![Town models](pictures/town-models.jpg) | **[Town models](town-models)**: yellow house, red car, straight road, tree, bench (GLB and OBJ) | [76 low poly town models](https://lanternrocket.itch.io/76-town-models) |
 | ![Space models](pictures/space-models.jpg) | **[Space models](space-models)**: station wall, floor, crate, small robot, blue fighter (GLB and OBJ) | [80 low poly space models](https://lanternrocket.itch.io/80-space-models) |
 | ![Dungeon models](pictures/dungeon-models.jpg) | **[Dungeon models](dungeon-models)**: wall, floor, chest, sword, red potion (GLB and OBJ) | [85 low poly dungeon models](https://lanternrocket.itch.io/85-dungeon-models) |
 | ![Nature models](pictures/nature-models.jpg) | **[Nature models](nature-models)**: pine, oak, mossy rock, campfire, mushroom (GLB and OBJ) | [88 low poly nature models](https://lanternrocket.itch.io/88-nature-models) |
