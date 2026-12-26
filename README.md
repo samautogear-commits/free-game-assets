@@ -1,0 +1,38 @@
+# Free game assets
+
+Free samples for your 2D or 3D game: low poly models, effects, skyboxes, surfaces and sounds.
+They work in Godot, Unity, Unreal Engine and Blender.
+
+Everything in this folder is free to use in your games, apps and films, also in ones you sell. No credit needed.
+
+[Download everything as one ZIP](https://github.com/samautogear-commits/free-game-assets/archive/refs/heads/main.zip)
+
+## What is here, and the whole packs
+
+Each whole pack costs $1.
+
+| | Free here | The whole pack |
+|---|---|---|
+| ![Dungeon models](pictures/dungeon-models.jpg) | **[Dungeon models](dungeon-models)**: wall, floor, chest, sword, red potion (GLB and OBJ) | [85 low poly dungeon models](https://lanternrocket.itch.io/85-dungeon-models) |
+| ![Nature models](pictures/nature-models.jpg) | **[Nature models](nature-models)**: pine, oak, mossy rock, campfire, mushroom (GLB and OBJ) | [88 low poly nature models](https://lanternrocket.itch.io/88-nature-models) |
+| ![Game effects](pictures/effects.jpg) | **[Effects](effects)**: explosion and fire, 64 pictures each, see-through PNG | [33 game effects](https://lanternrocket.itch.io/33-game-effects) |
+| ![Skies](pictures/skies.jpg) | **[Skies](skies)**: red sunset and moon night, 4096 x 2048 JPG with HDR light (EXR) | [32 game skies](https://lanternrocket.itch.io/32-game-skies) |
+| ![Surfaces](pictures/surfaces.jpg) | **[Surfaces](surfaces)**: mossy brick, white hull, wood planks, with normal, roughness, height and shade pictures | [64 game surfaces](https://lanternrocket.itch.io/64-game-surfaces) |
+| ![Sci-fi sounds](pictures/sci-fi-sounds.jpg) | **[Sci-fi sounds](sci-fi-sounds)**: blaster, energy blade, explosion, flyby and more (WAV) | [Sci-fi sound pack](https://lanternrocket.itch.io/sci-fi-sound-pack) |
+| ![Fantasy sounds](pictures/fantasy-sounds.jpg) | **[Fantasy sounds](fantasy-sounds)**: sword, bow, fire spell, wolf, door and more (WAV) | [Fantasy sound pack](https://lanternrocket.itch.io/fantasy-sound-pack) |
+
+The README.txt in each folder describes the whole pack and how to use the files in each engine.
+
+## What you may do
+
+- Use the files in as many games, apps, films and pictures as you like, free or paid.
+- Change them.
+- Only do not sell or give away the files by themselves, for example as your own asset pack.
+
+## How they were made
+
+Everything is computed by our own programs. The programs were written with the help of AI.
+
+## See them in use
+
+Our free browser games: [Lantern & Rocket](https://samautogear-commits.github.io/)

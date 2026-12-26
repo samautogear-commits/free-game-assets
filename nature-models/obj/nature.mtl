@@ -1,0 +1,10 @@
+newmtl Palette
+Ka 1 1 1
+Kd 1 1 1
+map_Kd palette.png
+newmtl Palette_Glow
+Ka 1 1 1
+Kd 1 1 1
+Ke 1 1 1
+map_Kd palette.png
+map_Ke palette.png
