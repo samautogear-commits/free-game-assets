@@ -11,10 +11,11 @@ Everything in this folder is free to use in your games, apps and films, also in 
 
 Each whole pack costs $1.
 
-Bundles for $1 each: [all four model packs](https://itch.io/s/249871/3d-model-bundle-town-space-dungeon-and-nature) and [effects, skies and surfaces](https://itch.io/s/249874/game-art-bundle-effects-skies-and-surfaces) until January 5, 2027, [both sound packs](https://itch.io/s/249771/game-sound-bundle-sci-fi-and-fantasy) until January 25, 2027.
+Bundles for $1 each: [all five model packs](https://itch.io/s/249871/3d-model-bundle-home-town-space-dungeon-and-nature) and [effects, skies and surfaces](https://itch.io/s/249874/game-art-bundle-effects-skies-and-surfaces) until January 5, 2027, [both sound packs](https://itch.io/s/249771/game-sound-bundle-sci-fi-and-fantasy) until January 25, 2027.
 
 | | Free here | The whole pack |
 |---|---|---|
+| ![Home models](pictures/home-models.jpg) | **[Home models](home-models)**: armchair, coffee table, bookshelf, plant, teddy bear (GLB and OBJ) | [108 low poly home models](https://lanternrocket.itch.io/108-home-models) |
 | ![Town models](pictures/town-models.jpg) | **[Town models](town-models)**: yellow house, red car, straight road, tree, bench (GLB and OBJ) | [76 low poly town models](https://lanternrocket.itch.io/76-town-models) |
 | ![Space models](pictures/space-models.jpg) | **[Space models](space-models)**: station wall, floor, crate, small robot, blue fighter (GLB and OBJ) | [80 low poly space models](https://lanternrocket.itch.io/80-space-models) |
 | ![Dungeon models](pictures/dungeon-models.jpg) | **[Dungeon models](dungeon-models)**: wall, floor, chest, sword, red potion (GLB and OBJ) | [85 low poly dungeon models](https://lanternrocket.itch.io/85-dungeon-models) |
