@@ -15,6 +15,7 @@ Bundles for $1 each: [all five model packs](https://itch.io/s/249871/3d-model-bu
 
 | | Free here | The whole pack |
 |---|---|---|
+| ![Game icons](pictures/game-icons.jpg) | **[Game icons](game-icons)**: ten icons in two styles, potion, sword, chest, bear, armchair, car, house, rocket, mushroom, tree (PNG) | [384 game icons](https://lanternrocket.itch.io/384-game-icons) |
 | ![Home models](pictures/home-models.jpg) | **[Home models](home-models)**: armchair, coffee table, bookshelf, plant, teddy bear (GLB and OBJ) | [108 low poly home models](https://lanternrocket.itch.io/108-home-models) |
 | ![Town models](pictures/town-models.jpg) | **[Town models](town-models)**: yellow house, red car, straight road, tree, bench (GLB and OBJ) | [76 low poly town models](https://lanternrocket.itch.io/76-town-models) |
 | ![Space models](pictures/space-models.jpg) | **[Space models](space-models)**: station wall, floor, crate, small robot, blue fighter (GLB and OBJ) | [80 low poly space models](https://lanternrocket.itch.io/80-space-models) |
