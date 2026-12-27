@@ -49,6 +49,10 @@ Everything is computed by our own programs. The programs were written with the h
 
 Our free browser games: [Lantern & Rocket](https://samautogear-commits.github.io/)
 
+## Small Godot 4 examples
+
+Water, sky, animations, explosion, forest and inventory, each with one short script: [godot-4-examples](https://github.com/samautogear-commits/godot-4-examples)
+
 ## Game Maker Tools
 
 Make your own sounds, seamless textures and skies. [Try them in your browser](https://samautogear-commits.github.io/sound-maker/), or get all three with big sizes and 64 finished surfaces for $1: [Game Maker Tools](https://lanternrocket.itch.io/64-game-surfaces)
