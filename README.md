@@ -54,3 +54,5 @@ Make your own game sounds in the browser, free: [sound maker](https://samautogea
 Make your own seamless textures in the browser, free: [texture maker](https://samautogear-commits.github.io/texture-maker/)
 
 Make your own game sky in the browser, free: [sky maker](https://samautogear-commits.github.io/sky-maker/)
+
+All three tools with their code: [free-game-tools](https://github.com/samautogear-commits/free-game-tools)
