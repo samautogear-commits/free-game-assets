@@ -49,10 +49,6 @@ Everything is computed by our own programs. The programs were written with the h
 
 Our free browser games: [Lantern & Rocket](https://samautogear-commits.github.io/)
 
-Make your own game sounds in the browser, free: [sound maker](https://samautogear-commits.github.io/sound-maker/)
+## Game Maker Tools
 
-Make your own seamless textures in the browser, free: [texture maker](https://samautogear-commits.github.io/texture-maker/)
-
-Make your own game sky in the browser, free: [sky maker](https://samautogear-commits.github.io/sky-maker/)
-
-All three tools with their code: [free-game-tools](https://github.com/samautogear-commits/free-game-tools)
+Make your own sounds, seamless textures and skies. [Try them in your browser](https://samautogear-commits.github.io/sound-maker/), or get all three with big sizes and 64 finished surfaces for $1: [Game Maker Tools](https://lanternrocket.itch.io/64-game-surfaces)
