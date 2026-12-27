@@ -48,3 +48,5 @@ Everything is computed by our own programs. The programs were written with the h
 ## See them in use
 
 Our free browser games: [Lantern & Rocket](https://samautogear-commits.github.io/)
+
+Make your own game sounds in the browser, free: [sound maker](https://samautogear-commits.github.io/sound-maker/)
