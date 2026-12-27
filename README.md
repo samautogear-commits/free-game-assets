@@ -17,6 +17,7 @@ Bundles for $1 each: [all seven model packs](https://itch.io/s/249871/3d-model-b
 
 | | Free here | The whole pack |
 |---|---|---|
+| ![Animated people](pictures/animated-people.jpg) | **[Animated people](animated-people)**: man, woman, knight, robot, with their movements (GLB, OBJ and icons) | [45 animated people, together with the 64 animals](https://lanternrocket.itch.io/64-animated-animals) |
 | ![Animated animals](pictures/animated-animals.jpg) | **[Animated animals](animated-animals)**: fox, cow, duck, small dog, with their movements (GLB, OBJ and icons) | [64 animated low poly animals](https://lanternrocket.itch.io/64-animated-animals) |
 | ![Food models](pictures/food-models.jpg) | **[Food models](food-models)**: burger, apple, donut, pizza slice, crate of carrots (GLB, OBJ and icons) | [145 low poly food models and 143 icons](https://lanternrocket.itch.io/145-food-models) |
 | ![Game menus](pictures/game-menus.jpg) | **[Game menus](game-menus)**: 14 pieces, buttons, panels and symbols in four styles (PNG, 9-slice) | [494 game menu pieces](https://lanternrocket.itch.io/game-menu-pack) |
