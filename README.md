@@ -52,3 +52,5 @@ Our free browser games: [Lantern & Rocket](https://samautogear-commits.github.io
 Make your own game sounds in the browser, free: [sound maker](https://samautogear-commits.github.io/sound-maker/)
 
 Make your own seamless textures in the browser, free: [texture maker](https://samautogear-commits.github.io/texture-maker/)
+
+Make your own game sky in the browser, free: [sky maker](https://samautogear-commits.github.io/sky-maker/)
