@@ -50,3 +50,5 @@ Everything is computed by our own programs. The programs were written with the h
 Our free browser games: [Lantern & Rocket](https://samautogear-commits.github.io/)
 
 Make your own game sounds in the browser, free: [sound maker](https://samautogear-commits.github.io/sound-maker/)
+
+Make your own seamless textures in the browser, free: [texture maker](https://samautogear-commits.github.io/texture-maker/)
