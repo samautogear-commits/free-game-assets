@@ -32,6 +32,7 @@ Bundles: [all seven model packs for $12.99](https://itch.io/s/249871/3d-model-bu
 | ![Surfaces](pictures/surfaces.jpg) | **[Surfaces](surfaces)**: mossy brick, white hull, wood planks, with normal, roughness, height and shade pictures | [64 game surfaces](https://lanternrocket.itch.io/64-game-surfaces) |
 | ![Sci-fi sounds](pictures/sci-fi-sounds.jpg) | **[Sci-fi sounds](sci-fi-sounds)**: blaster, energy blade, explosion, flyby and more (WAV) | [Sci-fi sound pack](https://lanternrocket.itch.io/sci-fi-sound-pack) |
 | ![Fantasy sounds](pictures/fantasy-sounds.jpg) | **[Fantasy sounds](fantasy-sounds)**: sword, bow, fire spell, wolf, door and more (WAV) | [Fantasy sound pack](https://lanternrocket.itch.io/fantasy-sound-pack) |
+| ![Horror sounds](pictures/horror-sounds.jpg) | **[Horror sounds](horror-sounds)**: monster scream, scratching, bone snap, gun, heart beat, ship hum and more (WAV) | [129 horror sounds](https://payhip.com/b/dxM7K), [listen first](https://samautogear-commits.github.io/horror-sounds/) |
 
 The README.txt in each folder describes the whole pack and how to use the files in each engine.
 
