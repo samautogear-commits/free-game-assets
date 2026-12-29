@@ -9,11 +9,11 @@ Everything in this folder is free to use in your games, apps and films, also in 
 
 ## What is here, and the whole packs
 
-Each whole pack costs $1.
+The whole packs cost $2.99 to $4.99.
 
 Also on itch.io as one [free game kit](https://lanternrocket.itch.io/free-game-kit).
 
-Bundles for $1 each: [all seven model packs](https://itch.io/s/249871/3d-model-bundle-people-animals-food-homes-and-more) and [menus, icons, effects, skies and surfaces](https://itch.io/s/249874/game-art-bundle-menus-icons-effects-skies-and-surfaces) until January 5, 2027, [both sound packs](https://itch.io/s/249771/game-sound-bundle-sci-fi-and-fantasy) until January 25, 2027.
+Bundles: [all seven model packs for $12.99](https://itch.io/s/249871/3d-model-bundle-people-animals-food-homes-and-more) and [menus, icons, effects, skies and surfaces for $7.99](https://itch.io/s/249874/game-art-bundle-menus-icons-effects-skies-and-surfaces) until January 5, 2027, [both sound packs](https://itch.io/s/249771/game-sound-bundle-sci-fi-and-fantasy) until January 25, 2027.
 
 | | Free here | The whole pack |
 |---|---|---|
@@ -55,4 +55,4 @@ Water, sky, animations, explosion, forest and inventory, each with one short scr
 
 ## Game Maker Tools
 
-Make your own sounds, seamless textures and skies. [Try them in your browser](https://samautogear-commits.github.io/sound-maker/), or get all three with big sizes and 64 finished surfaces for $1: [Game Maker Tools](https://lanternrocket.itch.io/64-game-surfaces)
+Make your own sounds, seamless textures and skies. [Try them in your browser](https://samautogear-commits.github.io/sound-maker/), or get all three with big sizes and 64 finished surfaces for $3.99: [Game Maker Tools](https://lanternrocket.itch.io/64-game-surfaces)
